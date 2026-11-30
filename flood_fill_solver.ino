@@ -1196,7 +1196,7 @@ static const int8_t START_X = 0;                    // start cell. (0,0) = SW co
 static const int8_t START_Y = 0;
 
 // ---- geometry / calibration: measure, then paste the values printed by "ccal" / "tcal" ----
-static float CELL_P_MM   = 225.0f;                          // cell pitch, wall centre to wall centre
+static float CELL_P_MM   = 245.0f;                          // cell pitch, wall centre to wall centre
 static float C_MM[4]     = { 61.8f, 57.9f, 96.2f, 97.0f };  // reading when centred in a closed cell: front, back, left, right
 static float TOF_GAIN[4] = { 1.0f, 1.0f, 1.0f, 1.0f };      // per-sensor ToF calibration (maze layer only): mm = gain * raw + off
 static float TOF_OFF[4]  = { 0.0f, 0.0f, 0.0f, 0.0f };
@@ -1228,10 +1228,10 @@ static const int      FREE_MAX       = 3;           // max cells per move, and m
 
 // ---- drive ----
 static float MV_KP     = 3.0f;                      // m/s per m of remaining distance (3 -> full speed beyond ~80 mm)
-static float MV_VMAX   = 0.4f;                     // m/s
+static float MV_VMAX   = 0.65f;                     // m/s
 static float MV_VCREEP = 0.05f;                     // m/s, minimum speed outside the stop band
-static float MV_ACC    = 1.6f;                      // m/s^2, limits speeding up only (stopping is never limited)
-static float MV_VMAX_EW   = 0.25f;                  // m/s max for E/W (strafe) moves: at 0.4 the robot drifted ~30 mm N/S and clipped wall ends
+static float MV_ACC    = 5.0f;                      // m/s^2, limits speeding up only (stopping is never limited)
+static float MV_VMAX_EW   = 0.65f;                  // m/s max for E/W (strafe) moves: at 0.4 the robot drifted ~30 mm N/S and clipped wall ends
 static float MV_VCREEP_EW = 0.07f;                  // m/s creep for E/W moves (strafing stalls at very low wheel speed)
 static const float    MV_VCORR        = 0.10f;      // m/s max during a settle correction
 static const float    MV_TOL_MM       = 3.0f;       // stop band: enter within this (speed 0) ...
