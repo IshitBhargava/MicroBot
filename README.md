@@ -42,7 +42,7 @@ It runs on a Raspberry Pi Pico 2. Four time-of-flight sensors, one on each side,
     <td>Photos of the robot.</td>
   </tr>
   <tr>
-    <td><a href="Microbot/">CAD</a></td>
+    <td><a href="MicroBot/">CAD</a></td>
     <td>Files for 3D printing the chassis</td>
   </tr>
 </table>
