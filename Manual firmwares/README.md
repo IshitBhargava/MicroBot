@@ -1,0 +1,1 @@
+This directory deals with the manual control aspects. the main goal of the files in this directory is to make the robot reliably move using a RC controller (a Flysky R6B has been with the PWM protocol with 4 channel).
