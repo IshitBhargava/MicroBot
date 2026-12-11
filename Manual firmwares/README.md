@@ -58,6 +58,5 @@ Each folder is a complete Arduino sketch, `firmware/firmware.ino`, with a copy o
 
 <ul>
   <li>Check <code>WHEEL_DIR</code> and <code>ENC_DIR</code>. Send <code>rpm 100,100,100,100</code> with the wheels off the ground: each wheel should turn clockwise and report positive rpm.</li>
-  <li><code>COUNTS_PER_REV</code> is 672 in these versions. The autonomous firmware uses a measured 814 for the current motors, so check it against yours.</li>
   <li>The PID gains are starting values. Tune them for your motors and battery.</li>
 </ul>
